@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:52:19+00:00",
+  "generated_at": "2026-11-29T01:59:14+00:00",
   "sources": {
     "onchain": "https://api.mainnet-beta.solana.com",
     "defi": "https://defillama.com/chain/Solana",
@@ -7,29 +7,29 @@
   },
   "epoch": {
     "epoch": 1099,
-    "slot_index": 326709,
+    "slot_index": 413033,
     "slots_in_epoch": 432000,
-    "progress_pct": 75.63,
-    "absolute_slot": 475094709,
-    "block_height": 453107122
+    "progress_pct": 95.61,
+    "absolute_slot": 475181033,
+    "block_height": 453193412
   },
   "performance": {
-    "tps_latest": 1294.1,
-    "tps_avg_1h": 1888.7,
-    "tps_peak_1h": 3053.8,
-    "non_vote_tps_latest": 1294.1,
-    "avg_slot_time_s": 0.214,
+    "tps_latest": 1718.1,
+    "tps_avg_1h": 1369.6,
+    "tps_peak_1h": 2077.7,
+    "non_vote_tps_latest": 1718.1,
+    "avg_slot_time_s": 0.213,
     "samples": 60
   },
   "health": "ok",
   "validators": {
-    "active": 655,
-    "delinquent": 10,
-    "delinquent_pct": 1.5,
-    "total_active_stake_sol": 423439967,
+    "active": 654,
+    "delinquent": 11,
+    "delinquent_pct": 1.65,
+    "total_active_stake_sol": 423429314,
     "nakamoto_coefficient": 17,
     "top10_stake_pct": 24.95,
-    "avg_commission_pct": 13.29,
+    "avg_commission_pct": 13.3,
     "top_validators": [
       {
         "vote_account": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
@@ -94,38 +94,38 @@
     ]
   },
   "supply": {
-    "total_sol": 638346265,
-    "circulating_sol": 592430338,
+    "total_sol": 638346185,
+    "circulating_sol": 592430256,
     "circulating_pct": 92.81
   },
   "defi": {
-    "tvl_usd": 4549230724,
-    "change_7d_pct": -0.01,
-    "change_30d_pct": -20.11
+    "tvl_usd": 4548988217,
+    "change_7d_pct": -1.01,
+    "change_30d_pct": -14.87
   },
   "stablecoins": {
-    "stablecoin_supply_usd": 2293014493,
-    "change_30d_pct": -12.83
+    "stablecoin_supply_usd": 2232950210.17,
+    "change_30d_pct": -7.07
   },
   "dex": {
-    "volume_24h_usd": 1031504044.38,
-    "volume_7d_usd": 8997528446.320002,
-    "change_1d_pct": 18.48
+    "volume_24h_usd": 960749089.1400001,
+    "volume_7d_usd": 7930410397.2300005,
+    "change_1d_pct": -6.86
   },
   "fees": {
-    "fees_24h_usd": 5787664.67,
-    "fees_7d_usd": 48345567.60000001,
-    "change_1d_pct": -5.95
+    "fees_24h_usd": 5319572.720000001,
+    "fees_7d_usd": 41759454.89999999,
+    "change_1d_pct": -7.66
   },
   "market": {
-    "price_usd": 70.43,
-    "market_cap_usd": 41725137013.898506,
-    "change_24h_pct": -2.11,
-    "volume_24h_usd": 1437308954.397105
+    "price_usd": 70.34,
+    "market_cap_usd": 41629168803.52682,
+    "change_24h_pct": -2.46,
+    "volume_24h_usd": 1404886784.5527272
   },
   "derived": {
-    "annualised_fees_usd": 2112497605,
-    "fees_to_mcap_ratio": 0.05063
+    "annualised_fees_usd": 1941644043,
+    "fees_to_mcap_ratio": 0.04664
   },
   "errors": [],
   "ok": true
