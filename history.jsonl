@@ -831,3 +831,4 @@
 {"t": "2026-12-09T11:10:14+00:00", "tps": 1107.4, "price": 60.62, "tvl": 4163270214, "stables": 2043575137.48, "dex_vol": 1211550350.04, "validators": 636, "delinquent": 38, "nakamoto": 18}
 {"t": "2026-12-10T02:54:48+00:00", "tps": 1760.8, "price": 61.02, "tvl": 4343627914, "stables": 2084382404.98, "dex_vol": 1036986871.0400001, "validators": 636, "delinquent": 39, "nakamoto": 18}
 {"t": "2026-12-10T17:58:31+00:00", "tps": 2351.2, "price": 59.2, "tvl": 4078704048, "stables": 2083506736.69, "dex_vol": 1317957366.38, "validators": 637, "delinquent": 38, "nakamoto": 18}
+{"t": "2026-12-11T09:08:15+00:00", "tps": 1959.8, "price": 56.75, "tvl": 3994848907, "stables": 2083152298.3, "dex_vol": 1160867844.45, "validators": 636, "delinquent": 42, "nakamoto": 18}
