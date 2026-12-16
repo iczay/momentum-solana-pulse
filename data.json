@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:54:27+00:00",
+  "generated_at": "2026-12-16T23:57:57+00:00",
   "sources": {
     "onchain": "https://api.mainnet-beta.solana.com",
     "defi": "https://defillama.com/chain/Solana",
@@ -7,29 +7,29 @@
   },
   "epoch": {
     "epoch": 1116,
-    "slot_index": 182751,
+    "slot_index": 283533,
     "slots_in_epoch": 432000,
-    "progress_pct": 42.3,
-    "absolute_slot": 482294751,
-    "block_height": 460297149
+    "progress_pct": 65.63,
+    "absolute_slot": 482395533,
+    "block_height": 460397689
   },
   "performance": {
-    "tps_latest": 2120.9,
-    "tps_avg_1h": 2270.8,
-    "tps_peak_1h": 3146.8,
-    "non_vote_tps_latest": 2120.9,
-    "avg_slot_time_s": 0.218,
+    "tps_latest": 2222.9,
+    "tps_avg_1h": 1883.4,
+    "tps_peak_1h": 2389.9,
+    "non_vote_tps_latest": 2222.9,
+    "avg_slot_time_s": 0.215,
     "samples": 60
   },
   "health": "ok",
   "validators": {
-    "active": 636,
-    "delinquent": 46,
-    "delinquent_pct": 6.74,
-    "total_active_stake_sol": 415752568,
+    "active": 637,
+    "delinquent": 45,
+    "delinquent_pct": 6.6,
+    "total_active_stake_sol": 415752571,
     "nakamoto_coefficient": 18,
     "top10_stake_pct": 24.96,
-    "avg_commission_pct": 13.63,
+    "avg_commission_pct": 13.92,
     "top_validators": [
       {
         "vote_account": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
@@ -94,17 +94,17 @@
     ]
   },
   "supply": {
-    "total_sol": 639375093,
-    "circulating_sol": 595596325,
+    "total_sol": 639374972,
+    "circulating_sol": 595596204,
     "circulating_pct": 93.15
   },
   "defi": {
-    "tvl_usd": 3801050600,
-    "change_7d_pct": -8.32,
-    "change_30d_pct": -19.71
+    "tvl_usd": 3793541436,
+    "change_7d_pct": -8.5,
+    "change_30d_pct": -19.87
   },
   "stablecoins": {
-    "stablecoin_supply_usd": 2137121129.81,
+    "stablecoin_supply_usd": 2137142529.05,
     "change_30d_pct": 6.68
   },
   "dex": {
@@ -118,14 +118,14 @@
     "change_1d_pct": -0.53
   },
   "market": {
-    "price_usd": 53.29,
-    "market_cap_usd": 31743140926.655632,
-    "change_24h_pct": -3.62,
-    "volume_24h_usd": 2225768988.248925
+    "price_usd": 54.17,
+    "market_cap_usd": 32252051756.8371,
+    "change_24h_pct": -1.32,
+    "volume_24h_usd": 2120853416.9130182
   },
   "derived": {
     "annualised_fees_usd": 2138328322,
-    "fees_to_mcap_ratio": 0.06736
+    "fees_to_mcap_ratio": 0.0663
   },
   "errors": [],
   "ok": true
