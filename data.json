@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:40:13+00:00",
+  "generated_at": "2026-12-25T22:46:40+00:00",
   "sources": {
     "onchain": "https://api.mainnet-beta.solana.com",
     "defi": "https://defillama.com/chain/Solana",
@@ -7,18 +7,18 @@
   },
   "epoch": {
     "epoch": 1124,
-    "slot_index": 315756,
+    "slot_index": 400733,
     "slots_in_epoch": 432000,
-    "progress_pct": 73.09,
-    "absolute_slot": 485883756,
-    "block_height": 463883989
+    "progress_pct": 92.76,
+    "absolute_slot": 485968733,
+    "block_height": 463968866
   },
   "performance": {
-    "tps_latest": 2090.9,
-    "tps_avg_1h": 1810.7,
-    "tps_peak_1h": 2279.2,
-    "non_vote_tps_latest": 2090.9,
-    "avg_slot_time_s": 0.216,
+    "tps_latest": 1693.2,
+    "tps_avg_1h": 1752.5,
+    "tps_peak_1h": 3081.5,
+    "non_vote_tps_latest": 1693.2,
+    "avg_slot_time_s": 0.217,
     "samples": 60
   },
   "health": "ok",
@@ -94,18 +94,18 @@
     ]
   },
   "supply": {
-    "total_sol": 639857531,
-    "circulating_sol": 596582207,
+    "total_sol": 639857440,
+    "circulating_sol": 596582116,
     "circulating_pct": 93.24
   },
   "defi": {
-    "tvl_usd": 4096821606,
-    "change_7d_pct": 4.82,
-    "change_30d_pct": -10.33
+    "tvl_usd": 4086389972,
+    "change_7d_pct": 4.55,
+    "change_30d_pct": -10.56
   },
   "stablecoins": {
-    "stablecoin_supply_usd": 1923765345.5,
-    "change_30d_pct": 3.01
+    "stablecoin_supply_usd": 1923572853.47,
+    "change_30d_pct": 3.0
   },
   "dex": {
     "volume_24h_usd": 1415097489.1,
@@ -118,14 +118,14 @@
     "change_1d_pct": -11.17
   },
   "market": {
-    "price_usd": 60.86,
-    "market_cap_usd": 36309163137.1999,
-    "change_24h_pct": -0.88,
-    "volume_24h_usd": 2441626157.3454156
+    "price_usd": 61.43,
+    "market_cap_usd": 36655489272.15927,
+    "change_24h_pct": 1.02,
+    "volume_24h_usd": 2124372391.2005072
   },
   "derived": {
     "annualised_fees_usd": 2072605754,
-    "fees_to_mcap_ratio": 0.05708
+    "fees_to_mcap_ratio": 0.05654
   },
   "errors": [],
   "ok": true
