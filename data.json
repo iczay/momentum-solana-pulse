@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:29:30+00:00",
+  "generated_at": "2026-12-27T19:39:56+00:00",
   "sources": {
     "onchain": "https://api.mainnet-beta.solana.com",
     "defi": "https://defillama.com/chain/Solana",
@@ -7,18 +7,18 @@
   },
   "epoch": {
     "epoch": 1126,
-    "slot_index": 198574,
+    "slot_index": 284596,
     "slots_in_epoch": 432000,
-    "progress_pct": 45.97,
-    "absolute_slot": 486630574,
-    "block_height": 464629864
+    "progress_pct": 65.88,
+    "absolute_slot": 486716596,
+    "block_height": 464715821
   },
   "performance": {
-    "tps_latest": 1658.2,
-    "tps_avg_1h": 1750.1,
-    "tps_peak_1h": 3114.7,
-    "non_vote_tps_latest": 1658.2,
-    "avg_slot_time_s": 0.216,
+    "tps_latest": 1994.7,
+    "tps_avg_1h": 1997.4,
+    "tps_peak_1h": 2552.0,
+    "non_vote_tps_latest": 1994.7,
+    "avg_slot_time_s": 0.217,
     "samples": 60
   },
   "health": "ok",
@@ -94,14 +94,14 @@
     ]
   },
   "supply": {
-    "total_sol": 639977954,
-    "circulating_sol": 596691668,
+    "total_sol": 639977855,
+    "circulating_sol": 596691569,
     "circulating_pct": 93.24
   },
   "defi": {
-    "tvl_usd": 4078715147,
-    "change_7d_pct": 0.35,
-    "change_30d_pct": -12.75
+    "tvl_usd": 4100377152,
+    "change_7d_pct": 0.88,
+    "change_30d_pct": -12.29
   },
   "stablecoins": {
     "stablecoin_supply_usd": 1838503558.66,
@@ -118,14 +118,14 @@
     "change_1d_pct": 9.92
   },
   "market": {
-    "price_usd": 60.37,
-    "market_cap_usd": 35993799858.70218,
-    "change_24h_pct": 0.41,
-    "volume_24h_usd": 910911708.5328847
+    "price_usd": 61.16,
+    "market_cap_usd": 36493620500.74547,
+    "change_24h_pct": 1.56,
+    "volume_24h_usd": 1119066384.32335
   },
   "derived": {
     "annualised_fees_usd": 1944645748,
-    "fees_to_mcap_ratio": 0.05403
+    "fees_to_mcap_ratio": 0.05329
   },
   "errors": [],
   "ok": true
